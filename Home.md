@@ -1,1 +1,1 @@
-Welcome to the FileUpload wiki!
+Welcome to the FileUpload
